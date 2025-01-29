@@ -900,8 +900,8 @@ Estos ejercicios hazlos dentro de la **carpeta P0** de tu repositorio **2020-202
 
 Sube estas dos imágenes al repositorio, cada una con su propio commit:
 
-* a)  Imagen: [Ejercicio2-img1.gif](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/Ejercicio2-img1.gif)
-* b)  Imagen: [Ejercicio2-img2.jpg](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/Ejercicio2-img2.jpg)
+* a)  Imagen: [Ejercicio2-img1.gif](https://github.com/jesusgpa/2024-2025-CSAAI/raw/main/L01/Ejercicio2-img1.gif)
+* b)  Imagen: [Ejercicio2-img2.jpg](https://github.com/jesusgpa/2024-2025-CSAAI/raw/main/L01/Ejercicio2-img2.jpg)
 
 ### Ejercicio 3
 
