@@ -4,8 +4,8 @@
 
 ## Teoría
 
+* [S0: Presentación](https://github.com/jesusgpa/2024-2025-CSAAI/wiki/S0)  
 <!--
-* [S0: Presentación](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/S0)  
 * [S1: Introducción a las tecnologías web](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-1-Introduccion-a-las-tecnologias-web)
 * [S2: HTML I](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-2-HTML)
 * [S3: CSS](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-3-CSS)
@@ -21,9 +21,9 @@
 
 ## Práctica 0: Herramientas
 
-<!--
-* [L1: VSCode y Github](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-Laboratorio-1-Practica-0)
--->
+
+* [L1: VSCode y Github](https://github.com/jesusgpa/2024-2025-CSAAI/wiki/Sesion-Laboratorio-1-Practica-0)
+
 
 ## Práctica 1
 
