@@ -290,7 +290,7 @@ Lo vamos a crear a partir de un **repositorio plantilla** que ya he configurado 
 
 En este repositorio es donde irás haciendo las prácticas. 
 
-Lo debes crear a partir de este repositorio **plantilla**: [2022-2023-CSAAI-Practicas](https://github.com/jesusgpa/2023-2024-CSAAI-Practicas). 
+Lo debes crear a partir de este repositorio **plantilla**: [2024-2025-CSAAI-Practicas](https://github.com/jesusgpa/2024-2025-CSAAI-Practicas). 
 
 Entra en su web y pincha en el botón verde que dice **Use this template**
 
