@@ -145,23 +145,34 @@ Algunos **hitos importantes** que han llevado a la web actual
 * **2015**: FPGAs Libres (Obijuan: Algo que a medio largo plaza tendrá un impacto muy grande en la tecnología)
 * **2018**: TikTok
 * **2019**:
+
 **5G comienza a desplegarse globalmente** – Nueva era de conectividad ultrarrápida.
 **GitHub Actions** – Automatización de flujos de trabajo en desarrollo de software.
+
 * **2020**:
+
 **Explosión del trabajo remoto** – Crecimiento del uso de herramientas colaborativas como Zoom, Slack, Notion y Microsoft Teams.
 **Boom del e-commerce y servicios digitales** – Amazon, Shopify y plataformas de streaming alcanzan nuevos picos de uso.
+
 * **2021**:
+
 **Web3 y auge de los NFTs** – Descentralización de la web y uso de blockchain en activos digitales.
 **Prohibición de Internet Explorer** – Microsoft anuncia el fin de soporte para el icónico navegador.
+
 * **2022**:
+
 **ChatGPT** – IA generativa transforma la forma en que interactuamos con la tecnología.
 **Figma adquirido por Adobe** – Gran impacto en el diseño colaborativo.
 **Twitter comprado por Elon Musk** – Cambios drásticos en la plataforma y despidos masivos.
+
 * **2023**:
+
 **Expansión de la IA generativa** – Modelos como ChatGPT, MidJourney y DALL·E influyen en múltiples industrias.
 **Apple lanza Vision Pro** – Primeros pasos hacia la computación espacial y realidad mixta.
 **Europa aprueba la Ley de Mercados Digitales (DMA)** – Regulación del poder de las grandes tecnológicas.
+
 * **2024**:
+
 **Google anuncia el fin de las cookies de terceros** – Transformación en el modelo de publicidad digital.
 **Microsoft y OpenAI presentan mejoras en IA** – Impacto masivo en productividad y creatividad.
 **Descentralización de redes sociales** – Crecimiento de alternativas como Mastodon y Bluesky.
