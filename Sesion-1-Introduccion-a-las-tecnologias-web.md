@@ -1,7 +1,7 @@
 # Sesión 1: Introducción a las tecnologías web
 
 * **Tiempo**: 2h (50 + 50min)
-* **Fecha**: Martes, 30 de Enero de 2024
+* **Fecha**: Martes, 4 de Febrero de 20245
 * **Objetivos de la sesión**:
   * Conocer los orígenes de internet y su evolución
   * Primer contacto con los elementos relacionados con la web
