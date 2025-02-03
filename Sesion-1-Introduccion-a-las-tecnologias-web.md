@@ -160,7 +160,7 @@ Algunos **hitos importantes** que han llevado a la web actual
 
 **Web3 y auge de los NFTs** – Descentralización de la web y uso de blockchain en activos digitales.
 
-**Prohibición de Internet Explorer** – Microsoft anuncia el fin de soporte para el icónico navegador.
+**Fin de Internet Explorer** – Microsoft anuncia el fin de soporte para el icónico navegador.
 
 * **2022**:
 
