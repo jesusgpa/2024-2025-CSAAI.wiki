@@ -1,12 +1,12 @@
 # Sesión Laboratorio 2: Práctica 1-1
 
 * **Tiempo**: 2h
-* **Fecha**: Jueves, 1 de Febrero de 2024
+* **Fecha**: Jueves, 6 de Febrero de 2025
 * **Objetivos de la sesión**:
-  * Enunciado de la práctica 1
+  * Enunciado de la práctica 0
   * Configuración del repositorio como página web
-  * Tener el "hola mundo" accesible como página web de github
-  * Preparar la plantilla para el CV
+  * Tener el listado de vuestras prácticas accesible como página web de github
+  * Usaremos la misma plantilla que utilizaremos para preparar la plantilla para el CV
 
 ## Contenido
 
