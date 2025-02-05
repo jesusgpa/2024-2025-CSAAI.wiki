@@ -33,7 +33,7 @@
 
 - [ ] **Configura** tu repositorio de prácticas como página web
 - [ ] **Añade** la **URL de tus prácticas** en la página principal de tu repo (About)
-- [ ] **Envíame** la **URL de tus prácticas** en la entrega que tienes en **Aula virtual** solo si no lo has hecho ya: [estudiantes](https://github.com/jesusgpa/2021-2023-CSAAI/wiki#estudiantes).
+- [ ] Prepara la entrega 0, te pediré la **URL de tus prácticas** con el índice de prácticas del curso, pronto estará la entrega habilitada en el *Aula Virtual*.
 - [ ] Prueba el ejemplo Hola mundo 1 y déjalo en **P1/S1/hola_mundo.html**
 - [ ] Prueba el ejemplo Hola mundo 2 y déjalo en **P1/S1/hola_mundo2.html**
 - [ ] Haz la plantilla de tu CV en **P1/index.html**
