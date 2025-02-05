@@ -62,7 +62,7 @@ Crea tu currículum (o falso currículum) utilizando **HTML5** y **CSS3**.
 
 Debe ser una **página estática** alojada en tu **repositorio de Github**, configurado como **página web** (github pages). 
 
-Debe estar accesible en la URL: **https://TU-USUARIO.github.io/2023-2024-CSAAI-Practicas/P1/**
+Debe estar accesible en la URL: **https://TU-USUARIO.github.io/2024-2025-CSAAI-Practicas/P1/**
 
 La página **deberá contener**, al menos, los siguientes elementos:
 
@@ -80,35 +80,35 @@ Para que nuestras páginas sean **visibles** en internet deben estar alojadas en
 
 Github nos permite **configurar** nuestros repositorios para que los ficheros que tenemos en ellos estén **accesibles via web**
 
-Nos metemos en nuestro repositorio de prácticas: **2023-2024-CSAAI-Practicas** y pinchamos en el botón de **Settings**
+Nos metemos en nuestro repositorio de prácticas: **2024-2025-CSAAI-Practicas** y pinchamos en el botón de **Settings**
 
-![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S02/github-website-settings.png)
+![](https://github.com/jesusgpa/2024-2025-CSAAI/raw/main/S02/github-website-settings.png)
 
 A la derecha tienes el apartado **Pages**, hacemos clic para ir a la configuración. 
 
-![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S02/github-website-pages.png)
+![](https://github.com/jesusgpa/2024-2025-CSAAI/raw/main/S02/github-website-pages.png)
 
 Buscamos el desplegable que hay debajo de **Branch** que por defecto está a **None**
 
-![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S02/github-website-branch.png)
+![](https://github.com/jesusgpa/2024-2025-CSAAI/raw/main/S02/github-website-branch.png)
 
 Este botón nos permite **configurar el repo** como **página web**, indicando la **rama del repositorio** que queremos utilizar como página: Seleccionamos **main**.
 
-![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S02/github-website-branch-main.png)
+![](https://github.com/jesusgpa/2024-2025-CSAAI/raw/main/S02/github-website-branch-main.png)
 
 Tras hacerlo, esto es lo que nos aparece:
 
-![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S02/github-website-branch-main-save.png)
+![](https://github.com/jesusgpa/2024-2025-CSAAI/raw/main/S02/github-website-branch-main-save.png)
 
 Para **completar** la operación pinchamos en el botón de **Save**.
 
-![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S02/github-website-branch-saved.png)
+![](https://github.com/jesusgpa/2024-2025-CSAAI/raw/main/S02/github-website-branch-saved.png)
 
 Nuestro repo se configura como servidor web y si actualizas las página, aparece la **URL** donde estará nuestra página web.
 
-![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S02/github-website-published.png)
+![](https://github.com/jesusgpa/2024-2025-CSAAI/raw/main/S02/github-website-published.png)
 
-En mi caso, como soy el usuario jesusgpa, la URL generada es esta: <https://jesusgpa.github.io/2023-2024-CSAAI-Practicas/>
+En mi caso, como soy el usuario jesusgpa, la URL generada es esta: <https://jesusgpa.github.io/2024-2025-CSAAI-Practicas/>
 
 En tu caso la URL será similar, pero con tu **Nombre de usuario** en vez de jesusgpa
 
@@ -116,7 +116,7 @@ Inicialmente, como todavía no hemos añadido ninguna página web, github crea u
 
 Si entras en la nueva URL verás algo como esto:
 
-![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S02/github-website-url.png)
+![](https://github.com/jesusgpa/2024-2025-CSAAI/raw/main/S02/github-website-url.png)
 
 **NOTA**: La configuración de un repo como página web puede llevar unos minutos. 
 
@@ -130,7 +130,7 @@ Si has completado el apartado anterior, ya tienes la URL disponible.
 
 La denominaremos: **URL de tus prácticas**, que debe tener esta pinta:
 
-> https://TU-USUARIO.github.io/2023-2024-CSAAI-Practicas/
+> https://TU-USUARIO.github.io/2024-2025-CSAAI-Practicas/
 
 Deberás realizar **dos acciones** con esta URL
 
@@ -140,17 +140,17 @@ Para que la URL de tus prácticas esté **accesible** para tí o cualquier otra 
 
 Ve a **tu repositorio** y pincha en el **botón de configuración** que está a la derecha de **About**, en la parte superior derecha
 
-![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S02/github-website-about.png)
+![](https://github.com/jesusgpa/2024-2025-CSAAI/raw/main/S02/github-website-about.png)
 
 Te aparecerá una ventana nueva donde deberás introducir la **URL de tus prácticas** en la entrada de texto que pone **Website**
 
-![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S02/github-website-about-details.png)
+![](https://github.com/jesusgpa/2024-2025-CSAAI/raw/main/S02/github-website-about-details.png)
 
 Tras apretar el botón verde de **Save changes** aparecerá tu URL en la zona de la derecha, debajo de About. 
 
 Ahora ya es visible para cualquiera
 
-![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S02/github-website-public-url.png)
+![](https://github.com/jesusgpa/2024-2025-CSAAI/raw/main/S02/github-website-public-url.png)
 
 Ya estamos listos para mostrar nuestras páginas al MUNDO
 
@@ -160,11 +160,11 @@ Ya estamos listos para mostrar nuestras páginas al MUNDO
 
 Recuerda que esta URL es la que tiene esta sintaxis: 
 
-> https://TU-USUARIO.github.io/2023-2024-CSAAI-Practicas/
+> https://TU-USUARIO.github.io/2024-2025-CSAAI-Practicas/
 
 ## Poniendo en marcha el hola_mundo
 
-El hola_mundo lo escribimos desde cero y lo probamos en local en la sesión anterior: [Escribiendo el hola mundo desde cero](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-1-Introduccion-a-las-tecnologias-web#introducci%C3%B3n-a-html)
+El hola_mundo lo escribimos desde cero y lo probamos en local en la sesión anterior: [Escribiendo el hola mundo desde cero](https://github.com/jesusgpa/2024-2025-CSAAI/wiki/Sesion-1-Introduccion-a-las-tecnologias-web#introducci%C3%B3n-a-html)
 
 Deberás guardar este fichero: **hola_mundo.html** en tu repositorio en la **carpeta P1/S1**
 
@@ -178,7 +178,7 @@ P1/S1/hola_mundo.html.
 
 La **URL completa** de tu **hola mundo** será:
 
-> https://jesusgpa.github.io/2023-2024-CSAAI-Practicas/P1/S1/hola_mundo.html
+> https://jesusgpa.github.io/2024-2025-CSAAI-Practicas/P1/S1/hola_mundo.html
 
 Desde el **navegador** del ordenador verás algo como esto:
 
@@ -356,7 +356,7 @@ Lo **subimos** al repositorio.
 
 Ahora vemos la **nueva página web**, que estará situada en esta URL (con tu nombre de usuario en vez del mío): 
 
-> https://jesusgpa.github.io/2023-2024-CSAAI-Practicas/P1/S1/hola_mundo2.html
+> https://jesusgpa.github.io/2024-2025-CSAAI-Practicas/P1/S1/hola_mundo2.html
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/hello2-09.png)
 
@@ -372,7 +372,7 @@ Esto es debido a las nuevas etiquetas `<meta>` que se han añadido
 
 * Tu CV debe estar en la URL: 
 
-> https://TU-USUARIO.github.io/2023-2024-CSAAI-Practicas/P1/
+> https://TU-USUARIO.github.io/2024-2025-CSAAI-Practicas/P1/
 
 Cuando no se indica fichero, el servidor web devuelve **index.html**. Por tanto, tu CV debe estar en ese fichero
 
