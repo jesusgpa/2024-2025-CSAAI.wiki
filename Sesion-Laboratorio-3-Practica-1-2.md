@@ -19,14 +19,14 @@
 
 ## Tareas SL2 P1.2
 
-- [ ] Haz los ejemplos de la [sesión 2 de teoría](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-2-HTML) en P1/S2
+- [ ] Haz los ejemplos de la [sesión 2 de teoría](https://github.com/jesusgpa/2024-2025-CSAAI/wiki/Sesion-2-HTML) en P1/S2
 - [ ] Súbelos al repo y compruébalos desde el ordenador y el teléfono móvil
 - [ ] Crea una página índice con enlaces a todos los ejemplos: P1/S2/index.html
 - [ ] Vamos a revisar la plantilla para el CV y añadir nuevos elementos
 
 ## ¡A practicar!
 
-Para **practicar** con las **etiquetas HTML** haz desde cero los ejemplos mostrados en la [sesión 2 de teoría](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-2-HTML). 
+Para **practicar** con las **etiquetas HTML** haz desde cero los ejemplos mostrados en la [sesión 2 de teoría](https://github.com/jesusgpa/2024-2025-CSAAI/wiki/Sesion-2-HTML). 
 
 Guárdalos en **ficheros independientes** y sitúalos en el **directorio P1/S2** de tus prácticas. 
 
@@ -55,7 +55,7 @@ Vamos a revisar sus elementos y a hacer algunas modificaciones.
 
 ## Resumen de tareas a realizar
 
-- [ ] Haz los ejemplos de la [sesión 2 de teoría](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-2-HTML) en P1/S2
+- [ ] Haz los ejemplos de la [sesión 2 de teoría](https://github.com/jesusgpa/2024-2025-CSAAI/wiki/Sesion-2-HTML) en P1/S2
 - [ ] Súbelos al repo y compruébalos desde el ordenador y el teléfono móvil
 - [ ] Crea una página índice con enlaces a todos los ejemplos: P1/S2/index.html
 - [ ] Empezar a trabajar con la plantilla del CV
