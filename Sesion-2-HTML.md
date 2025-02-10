@@ -598,7 +598,7 @@ Todos los texto se ven con el **mismo estilo**, porque no se ha definido ninguno
 
 Los **tres bloques div** están en **tres líneas separadas**. 
 
-Mientras que los **dos bloques span** se sitúan a continuación del bloque 2, **en la misma línea**
+Mientras que los **dos bloques span** se sitúan a continuación del bloque 2, **en la misma línea**.
 
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/html-07-genericas-01.png)
