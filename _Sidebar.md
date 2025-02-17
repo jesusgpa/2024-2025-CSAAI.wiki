@@ -94,20 +94,20 @@
 * L13: Laboratorio / Tutorías
 -->
 
-## Examenes
-<!--
+## Exámenes Anteriores
+
 * **2018-Mayo-18: Ordinario**: ([Enunciado](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/Examenes/2018-05-18-Ordinario/2018-05-18-Ordinario-CSAAI-Teoria.pdf)), ([Soluciones](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/Examenes/2018-05-18-Ordinario/2018-05-18-Ordinario-CSAAI-Teoria-Solucion.pdf))
 * **2019-Mayo-09: Ordinario**: ([Enunciado](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/Examenes/2019-05-09-Ordinario/2019-mayo-09-teoria-csaai.pdf)), ([Soluciones](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/Examenes/2019-05-09-Ordinario/2019-mayo-09-teoria-csaai-sol.pdf))
 * **2019-Junio-20: Extra**: ([Enunciado](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/Examenes/2019-06-20-Extra/2019-junio-20-teoria-csaai.pdf)),([Soluciones](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/Examenes/2019-06-20-Extra/2019-junio-20-teoria-csaai-sol.pdf))  
 * **2021-Abril-13: Parcial 1 Ordinario** ([Enunciado y Soluciones](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/Examen:-2021_04_13))
 * **2021-Junio-01: Parcial 2 Ordinario** ([Enunciado y Soluciones](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/Examen:-2021_06_01))
 * **2021-Junio-29: Extra** ([Enunciado y Soluciones](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/Examen:-2021_06_29))
--->
+
 
 ### Curso 2024/2025
 
+* [2024 - 13 de Marzo: L3204 9:00 - 12:00 Parcial 1 ]  
 <!--
-* [2024 - 7 de Marzo: L3204 9:00 - 12:00 Parcial 1 ]  
 * [2024 - 13 de Mayo L3202 y L3203 9:00 - 12:00 : Parcial 2 ]
 * [2024 - 26 de Junio L3204 (Por confirmar) 9:00 - 12:00 : Final. Conv. extraordinaria + Entrega de prácticas ]
 -->
