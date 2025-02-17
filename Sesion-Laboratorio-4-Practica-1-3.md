@@ -1,7 +1,7 @@
 # Sesión Laboratorio 4: Práctica 1-3
 
 * **Tiempo**: 2h
-* **Fecha**: Jueves, 15 de Febrero de 2024
+* **Fecha**: Jueves, 20 de Febrero de 2025
 * **Objetivos de la sesión**:
   * Practicar con CSS y Visual Code
   * Manejar el editor de estilos del navegador
