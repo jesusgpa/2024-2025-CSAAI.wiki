@@ -1,7 +1,7 @@
 # Sesión 6: Animaciones
 
 * **Tiempo**: 2h (50 + 50 min)
-* **Fecha**: Martes 5 de Marzo de 2024
+* **Fecha**: Martes 11 de Marzo de 2025
 * **Objetivos de la sesión**:
   * Manejo básico del canvas
   * Animaciones en el canvas
