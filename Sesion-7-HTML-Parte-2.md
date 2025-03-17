@@ -1,7 +1,7 @@
 # Sesión 7: HTML (Parte 2)
 
 * **Tiempo**: 2h (50 + 50min)
-* **Fecha**: Jueves 19 de Marzo de 2024 
+* **Fecha**: Martes 18 de Marzo de 2025 
 * **Objetivos de la sesión**:
   * Aprender nuevos elementos de HTML y su control con Javascript: Control de la interfaz, lectura de teclas, Sonidos y reproducción de vídeo
 
