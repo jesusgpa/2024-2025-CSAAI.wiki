@@ -347,7 +347,7 @@ El usuario puede introducir cualquier cadena de caracteres.
 
 Una vez que ha terminado debe pulsar la tecla ENTER. 
 
-El atributo `placeholder` permite establecer el número de caracteres máximo que se pueden introducir. 
+El atributo `maxlength` permite establecer el número de caracteres máximo que se pueden introducir. 
 
 El atributo `placeholder` se usa para introducir un valor de ejemplo dentro de la caja del texto, o un comentario sobre algo. 
 
