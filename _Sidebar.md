@@ -38,7 +38,7 @@
 * [L6: Una calculadora simple](https://github.com/jesusgpa/2024-2025-CSAAI/wiki/Sesion-Laboratorio-6-Practica-2-2)  
 * [L7: Tips & Code Snippets](https://github.com/jesusgpa/2024-2025-CSAAI/wiki/Sesion-Laboratorio-7-Practica-2-3)
 
-## Práctica 3
+## Práctica 3: Invasión Alienígena
 
 <!--
 ## Práctica 3: Tiro parabólico
@@ -49,19 +49,17 @@
 
 <!-- * [L10: Destruyendo ladrillos](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-Laboratorio-10-Practica-3-3) -->
 
-## Práctica 4
 
-<!--
 ## Práctica 4: The Memory Games
 
+<!--
 * [L10: Memory](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-Laboratorio-10-Practica-4-1)
 * [L11: The Memory, el juego](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-Laboratorio-11-Practica-4-2)
 -->
 
-## Práctica 5
+## Práctica 5: Simulando la red
 
 <!--
-## Práctica 5: Simulando la red
 
 * [L12: Simulando la red](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-Laboratorio-12-Practica-5-1)
 * [L13: The Internet](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-Laboratorio-13-Practica-5-2)
