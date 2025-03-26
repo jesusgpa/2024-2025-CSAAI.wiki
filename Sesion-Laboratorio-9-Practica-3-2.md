@@ -259,7 +259,7 @@ Por eso te recomiendo utilizar una función que devuelva una posición aleatoria
 
 Si no recuerdas cómo utilizar la biblioteca matemática para obtener un número aleatorio tienes un buen ejemplo en esta sesión.
 
-[Sesión Laboratorio 7: Práctica 2-3](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-Laboratorio-7-Practica-2-3)
+[Sesión Laboratorio 7: Práctica 2-3](https://github.com/jesusgpa/2024-2025-CSAAI/wiki/Sesion-Laboratorio-7-Practica-2-3)
 
 
 Una vez resuelto eso.
