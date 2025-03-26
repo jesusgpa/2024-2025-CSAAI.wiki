@@ -1,7 +1,7 @@
 # Sesión Laboratorio 9: Práctica 3-2
 
 * **Tiempo**: 2h
-* **Fecha**: Jueves 4 de Abril de 2024
+* **Fecha**: Jueves 27 de Marzo de 2025
 * **Objetivos de la sesión**:
   * Posicionar el proyectil
   * Posicionar el objetivo
@@ -367,7 +367,7 @@ Recuerda, el objetivo debe estar en una nueva posición al volver a empezar. ;)
 
 ## Introducción a las animaciones.
 
-[Sesión 6 Animaciones](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-6-Animaciones)
+[Sesión 6 Animaciones](https://github.com/jesusgpa/2024-2025-CSAAI/wiki/Sesion-6-Animaciones)
 
 ## Si has pensado en añadir sonidos 
 
@@ -379,7 +379,7 @@ Estos son algunos **sonidos del rebote** de una pelota en la raqueta y en las pa
 
 Encontrarás como utilizar los sonidos en esta sesión.
 
-[Sesión 7: HTML II](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-7-HTML-Parte-2)
+[Sesión 7: HTML II](https://github.com/jesusgpa/2024-2025-CSAAI/wiki/Sesion-7-HTML-Parte-2)
 
 ## Es hora de practicar 
 
