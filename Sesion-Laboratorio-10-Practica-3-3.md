@@ -244,7 +244,9 @@ Vemos que el ladrillo (0,1) no aparece.
 
 ## Ejemplo 2: Jugando con las propiedades de los ladrillos
 
-Jugando con las propiedades de los ladrillos, podemos cambiar su tamaño. Y también podemos
+Jugando con las propiedades de los ladrillos, podemos cambiar su tamaño. Y también podemos cambiar el número de filas y columnas que queremos mostrar, y su posición inicial respecto del canvas.
+
+* **breakout.hmtl**
 
 ```html
 <!DOCTYPE html>
@@ -264,6 +266,8 @@ Jugando con las propiedades de los ladrillos, podemos cambiar su tamaño. Y tamb
 </html>
 ```
 
+* **breakout.css**
+
 ```css
 
 body {
@@ -280,6 +284,8 @@ canvas {
     margin: auto;
 }
 ```
+
+* **breakout.js**
 
 ```js
 const canvas = document.getElementById("canvas");
