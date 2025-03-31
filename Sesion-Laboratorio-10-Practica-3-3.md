@@ -378,31 +378,107 @@ moveBricks() para manejar el movimiento.
 * **breakout-03.js**
 
 ```js
-Añadir velocidad y dirección:
+const canvas = document.getElementById("canvas");
 
-Se incluye brickSpeed y brickDirection para mover los ladrillos horizontalmente.
+canvas.width = 800;
+canvas.height = 600;
 
-Detectar colisiones con bordes:
+const ctx = canvas.getContext("2d");
 
-Antes de mover los ladrillos, se comprueba si alguno va a salirse del canvas.
+//-- Constantes de los ladrillos
+const LADRILLO = {
+    F: 3,  // Filas
+    C: 8,  // Columnas
+    w: 60,
+    h: 20,
+    origen_x: 50,
+    origen_y: 50,
+    padding: 5,
+    visible: true,
+    brickSpeed: 2
+};
 
-Si ocurre, se cambia la dirección multiplicando brickDirection por -1.
+//-- Dirección de los ladrillos
+let brickDirection = 1; // 1 = derecha, -1 = izquierda
 
-Actualizar posiciones:
+//-- Estructura de los ladrillos
+const ladrillos = [];
 
-En cada frame, se mueve la posición x de todos los ladrillos.
+//-- Crear los ladrillos
+for (let i = 0; i < LADRILLO.F; i++) {
+    ladrillos[i] = [];
+    for (let j = 0; j < LADRILLO.C; j++) {
+        ladrillos[i][j] = {
+            x: LADRILLO.origen_x + ((LADRILLO.w + LADRILLO.padding) * j),
+            y: LADRILLO.origen_y + ((LADRILLO.h + LADRILLO.padding) * i),
+            w: LADRILLO.w,
+            h: LADRILLO.h,
+            padding: LADRILLO.padding,
+            visible: LADRILLO.visible
+        };
+    }
+}
 
-Animación continua:
+//-- Dibujar ladrillos
+function drawBricks() {
+    for (let i = 0; i < LADRILLO.F; i++) {
+        for (let j = 0; j < LADRILLO.C; j++) {
+            const brick = ladrillos[i][j];
+            if (brick.visible) {
+                ctx.beginPath();
+                ctx.rect(brick.x, brick.y, brick.w, brick.h);
+                ctx.fillStyle = 'blue';
+                ctx.fill();
+                ctx.closePath();
+            }
+        }
+    }
+}
 
-Se encapsula todo en una función update() que usa requestAnimationFrame para actualizar constantemente.
+//-- Mover ladrillos
+function moveBricks() {
+    let changeDirection = false;
 
-Separación en funciones:
+    for (let i = 0; i < LADRILLO.F; i++) {
+        for (let j = 0; j < LADRILLO.C; j++) {
+            const brick = ladrillos[i][j];
+            if (brick.visible) {
+                const nextX = brick.x + LADRILLO.brickSpeed * brickDirection;
+                if (nextX < 0 || nextX + brick.w > canvas.width) {
+                    changeDirection = true;
+                    break;
+                }
+            }
+        }
+        if (changeDirection) break;
+    }
 
-drawBricks() para pintar los ladrillos.
+    if (changeDirection) {
+        brickDirection *= -1;
+    }
 
-draw() para limpiar y redibujar todo.
+    for (let i = 0; i < LADRILLO.F; i++) {
+        for (let j = 0; j < LADRILLO.C; j++) {
+            ladrillos[i][j].x += LADRILLO.brickSpeed * brickDirection;
+        }
+    }
+}
 
-moveBricks() para manejar el movimiento.
+//-- Dibujar todo
+function draw() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    drawBricks();
+}
+
+//-- Bucle principal
+function update() {
+    moveBricks();
+    draw();
+    requestAnimationFrame(update);
+}
+
+update();
+
 ```
 
 ## ¡A practicar!
