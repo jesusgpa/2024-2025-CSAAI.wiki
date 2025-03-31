@@ -242,6 +242,101 @@ Esto es lo que obtenemos:
 
 Vemos que el ladrillo (0,1) no aparece.
 
+## Ejemplo 2: Jugando con las propiedades de los ladrillos
+
+Jugando con las propiedades de los ladrillos, podemos cambiar su tamaño. Y también podemos
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="breakout-01.js" defer></script>
+    <title>BreackOut</title>
+    <link rel="stylesheet" href="breakout.css">
+</head>
+<body>
+    <h1>BreakOut</h1>
+    <canvas id="canvas"></canvas>
+</body>
+</html>
+```
+
+```css
+
+body {
+    text-align: center;
+    background-color: black;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+canvas {
+    background-color: #111;
+    border: 2px solid white;
+    display: block;
+    margin: auto;
+}
+```
+
+```js
+const canvas = document.getElementById("canvas");
+
+canvas.width = 800;
+canvas.height = 600;
+
+const ctx = canvas.getContext("2d");
+
+//-- Constantes de los ladrillos
+const LADRILLO = {
+    F: 3,  // Filas
+    C: 8,  // Columnas
+    w: 60,
+    h: 20,
+    origen_x: 50,
+    origen_y: 50,
+    padding: 5,
+    visible: true
+};
+
+//-- Estructura de los ladrillos
+const ladrillos = [];
+
+//-- Crear los ladrillos
+for (let i = 0; i < LADRILLO.F; i++) {
+    ladrillos[i] = [];
+    for (let j = 0; j < LADRILLO.C; j++) {
+      ladrillos[i][j] = {
+          x: LADRILLO.origen_x + ((LADRILLO.w + LADRILLO.padding) * j),
+          y: LADRILLO.origen_y + ((LADRILLO.h + LADRILLO.padding) * i),
+          w: LADRILLO.w,
+          h: LADRILLO.h,
+          padding: LADRILLO.padding,
+          visible: LADRILLO.visible
+        };
+    }
+}
+
+//ladrillos[0][1].visible = false;
+
+
+//-- Dibujar ladrillos
+for (let i = 0; i < LADRILLO.F; i++) {
+    for (let j = 0; j < LADRILLO.C; j++) {
+
+      //-- Si el ladrillo es visible se pinta
+      if (ladrillos[i][j].visible) {
+        ctx.beginPath();
+        ctx.rect(ladrillos[i][j].x, ladrillos[i][j].y, LADRILLO.w, LADRILLO.h);
+        ctx.fillStyle = 'blue';
+        ctx.fill();
+        ctx.closePath();
+      }
+    }
+}
+```
 
 ## ¡A practicar!
 
