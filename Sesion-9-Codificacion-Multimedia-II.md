@@ -259,7 +259,9 @@ Cuando una onda electromagnética pasa de un medio a otro, la onda se divide en 
 
 En ambos casos, **la frecuencia NO varía**.
 
-Sin embargo, el **ángulo de la onda refractada** depende de la longitud de onda, que sí que **cambia con el medio**.
+Sin embargo, el **ángulo de la onda refractada** depende de la [longitud de onda](https://es.wikipedia.org/wiki/Longitud_de_onda), que sí que **cambia con el medio**.
+
+**Velocidad = Frecuencia × Longitud de onda**
 
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S09/Imagenes/video-02.png)
 
