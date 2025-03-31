@@ -249,7 +249,7 @@ A frecuencias más altas, tenemos las **microondas**, que hacen vibrar las molé
 
 Si seguimos subiendo tenemos la **el espectro de luz visible**, que es la porción de todo el espectro visible que el ser humano es capaz de ver.
 
-En concreto la franja comprendida entre los 380 nm y los 780 nm.
+En concreto **la franja comprendida entre los 380 nm y los 780 nm**.
 
 Mediante los **fotorreceptores** situados en el ojo humano, somos capaces de percibir las diferentes longitudes de onda como un color diferente, lo veremos más adelante, la descomposición de la luz blanca en todas sus longitudes de onda mediante un prisma nos permite ver los colores que la componen.
 
