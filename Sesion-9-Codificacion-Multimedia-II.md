@@ -265,6 +265,8 @@ Sin embargo, el **ángulo de la onda refractada** depende de la longitud de onda
 
 Esta propiedad es la que le sirvió a **Newton** para demostrar que **la luz blanca** está formada por componentes más fundamentales, que percibimos como **colores**.
 
+![](https://github.com/jesusgpa/2024-2025-CSAAI/raw/main/S09/Imagenes/sir-isaac-newton.jpg)
+
 Es el famoso experimento del [prisma](https://es.wikipedia.org/wiki/Prisma_(%C3%B3ptica)).
 
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S09/Imagenes/video-03.png)
