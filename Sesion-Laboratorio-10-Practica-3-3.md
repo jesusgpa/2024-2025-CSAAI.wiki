@@ -285,7 +285,7 @@ canvas {
 }
 ```
 
-* **breakout.js**
+* **breakout-01.js**
 
 ```js
 const canvas = document.getElementById("canvas");
@@ -342,6 +342,67 @@ for (let i = 0; i < LADRILLO.F; i++) {
       }
     }
 }
+```
+
+## Ejemplo 3: Jugando con las propiedades de los ladrillos
+
+Y para hacer que todos los ladrillos se muevan a la vez ¿Cómo lo hacemos?.
+
+
+1. **Añadir velocidad y dirección:**
+
+Se incluye brickSpeed y brickDirection para mover los ladrillos horizontalmente.
+
+2. **Detectar colisiones con bordes:**
+
+Antes de mover los ladrillos, se comprueba si alguno va a salirse del canvas.
+
+Si ocurre, se cambia la dirección multiplicando brickDirection por -1.
+
+3. **Actualizar posiciones:**
+
+En cada frame, se mueve la posición x de todos los ladrillos.
+
+4. **Animación continua:**
+
+Se encapsula todo en una función update() que usa requestAnimationFrame para actualizar constantemente.
+
+5. **Separación en funciones:**
+
+drawBricks() para pintar los ladrillos.
+
+draw() para limpiar y redibujar todo.
+
+moveBricks() para manejar el movimiento.
+
+* **breakout-03.js**
+
+```js
+Añadir velocidad y dirección:
+
+Se incluye brickSpeed y brickDirection para mover los ladrillos horizontalmente.
+
+Detectar colisiones con bordes:
+
+Antes de mover los ladrillos, se comprueba si alguno va a salirse del canvas.
+
+Si ocurre, se cambia la dirección multiplicando brickDirection por -1.
+
+Actualizar posiciones:
+
+En cada frame, se mueve la posición x de todos los ladrillos.
+
+Animación continua:
+
+Se encapsula todo en una función update() que usa requestAnimationFrame para actualizar constantemente.
+
+Separación en funciones:
+
+drawBricks() para pintar los ladrillos.
+
+draw() para limpiar y redibujar todo.
+
+moveBricks() para manejar el movimiento.
 ```
 
 ## ¡A practicar!
