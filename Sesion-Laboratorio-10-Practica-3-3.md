@@ -246,7 +246,7 @@ Vemos que el ladrillo (0,1) no aparece.
 
 Jugando con las propiedades de los ladrillos, podemos cambiar su tamaño. Y también podemos cambiar el número de filas y columnas que queremos mostrar, y su posición inicial respecto del canvas.
 
-![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L10/Images/breakout-ladrillos-estaticos.png)
+![](https://github.com/jesusgpa/2024-2025-CSAAI/raw/main/L10/Images/breakout-ladrillos-estaticos.png)
 
 * **breakout.hmtl**
 
@@ -497,7 +497,7 @@ En esta versión añadimos una **pelota en movimiento** que permite probar la de
 
 Este ejemplo sirve como **base para introducir disparos, proyectiles o físicas simples** en el futuro desarrollo del juego.
 
-![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L10/Images/breakout-ladrillos-movimiento-proyectil-bola-roja.png)
+![](https://github.com/jesusgpa/2024-2025-CSAAI/raw/main/L10/Images/breakout-ladrillos-movimiento-proyectil-bola-roja.png)
 
 * **breakout-04.js**
 
