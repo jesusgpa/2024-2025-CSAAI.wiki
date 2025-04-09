@@ -199,6 +199,44 @@ Puedes utilizar estos recursos.
 
 Este Boss final es bastante amable, no se mueve y es sencillo de finalizar, vamos a hacerlo un poco más complicado.
 
+Empezamos por añadir velocidad horizontal y vertical al Boss:
+
+```js
+const boss = {
+    x: canvas.width / 2 - 75,
+    y: 100,
+    width: 150,
+    height: 150,
+    health: 10,
+    alive: true,
+    dx: 2, // velocidad horizontal
+    dy: 0.5 // velociadad horizontal
+};
+```
+
+Añadimos una función adicional para moverl al Boos, **moveBoss()**:
+
+```js
+function moveBoss() {
+    if (!boss.alive) return;
+
+    boss.x += boss.dx;
+    boss.y += boss.dy;
+
+    // Rebote en bordes
+    if (boss.x <= 0 || boss.x + boss.width >= canvas.width) {
+        boss.dx *= -1;
+    }
+    if (boss.y <= 50 || boss.y + boss.height >= canvas.height / 2) {
+        boss.dy *= -1;
+    }
+
+    // Cambio aleatorio de dirección cada X frames
+    if (Math.random() < 0.01) boss.dx *= -1;
+    if (Math.random() < 0.01) boss.dy *= -1;
+}
+```
+
 
 
 ## Conclusiones
