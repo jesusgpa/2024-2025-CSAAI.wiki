@@ -176,7 +176,15 @@ document.addEventListener("keyup", (e) => {
 update();
 ```
 
-* ![hit.mp3](https://github.com/jesusgpa/2024-2025-CSAAI/raw/main/L10/sound/hit.mp3)
+### Sonidos
+
+* [hit.mp3](https://github.com/jesusgpa/2024-2025-CSAAI/raw/main/L10/sound/hit.mp3)
+* [victory.mp3](https://github.com/jesusgpa/2024-2025-CSAAI/raw/main/L10/sound/victory.mp3)
+* [shoot.mp3](https://github.com/jesusgpa/2024-2025-CSAAI/raw/main/L10/sound/shoot.mp3)
+
+### Imágenes
+
+* [hit.mp3](https://github.com/jesusgpa/2024-2025-CSAAI/raw/main/L10/assets/boss.png)
 
 ## Conclusiones
 
