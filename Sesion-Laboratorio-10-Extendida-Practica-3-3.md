@@ -33,6 +33,144 @@
 </html>
 ```
 
+* **alien-invaders.css**
+
+```css
+body { 
+    margin: 0; 
+    background: black; 
+    color: white; 
+    text-align: center; 
+}
+
+canvas { 
+    display: block; 
+    margin: 0 auto; 
+    background: #111; 
+}
+```
+
+* **alien-invaders-last-boss.js**
+
+```js
+const canvas = document.getElementById("gameCanvas");
+const ctx = canvas.getContext("2d");
+
+const bossImg = new Image();
+bossImg.src = "assets/boss.png";
+
+const shootSound = new Audio("sound/shoot.mp3");
+const hitSound = new Audio("sound/hit.mp3");
+const victorySound = new Audio("sound/victory.mp3");
+
+const player = {
+    x: canvas.width / 2 - 25,
+    y: canvas.height - 60,
+    width: 50,
+    height: 50,
+    speed: 5,
+    dx: 0
+};
+
+const bullets = [];
+
+const boss = {
+    x: canvas.width / 2 - 75,
+    y: 100,
+    width: 150,
+    height: 150,
+    health: 10,
+    alive: true
+};
+
+let victory = false;
+
+function drawPlayer() {
+    ctx.fillStyle = "white";
+    ctx.fillRect(player.x, player.y, player.width, player.height);
+}
+
+function drawBoss() {
+    if (boss.alive) {
+        ctx.drawImage(bossImg, boss.x, boss.y, boss.width, boss.height);
+    }
+}
+
+function drawBullets() {
+    ctx.fillStyle = "red";
+    bullets.forEach(bullet => {
+        ctx.fillRect(bullet.x, bullet.y, bullet.width, bullet.height);
+    });
+}
+
+function moveBullets() {
+    bullets.forEach((bullet, index) => {
+        bullet.y -= bullet.speed;
+        if (bullet.y < 0) bullets.splice(index, 1);
+    });
+}
+
+function checkCollisions() {
+    bullets.forEach((bullet, bIndex) => {
+        if (boss.alive &&
+            bullet.x < boss.x + boss.width &&
+            bullet.x + bullet.width > boss.x &&
+            bullet.y < boss.y + boss.height &&
+            bullet.y + bullet.height > boss.y) {
+            bullets.splice(bIndex, 1);
+            boss.health--;
+            hitSound.play();
+            if (boss.health <= 0) {
+                boss.alive = false;
+                victory = true;
+                victorySound.play();
+            }
+        }
+    });
+}
+
+function shoot() {
+    bullets.push({ x: player.x + player.width / 2 - 2.5, y: player.y, width: 5, height: 10, speed: 5 });
+    shootSound.play();
+}
+
+function drawVictory() {
+    ctx.fillStyle = "green";
+    ctx.font = "40px Arial";
+    ctx.fillText("¡Victoria!", canvas.width / 2 - 80, canvas.height / 2);
+}
+
+function draw() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    drawPlayer();
+    drawBoss();
+    drawBullets();
+    if (victory) drawVictory();
+}
+
+function update() {
+    if (!victory) {
+        player.x += player.dx;
+        if (player.x < 0) player.x = 0;
+        if (player.x + player.width > canvas.width) player.x = canvas.width - player.width;
+        moveBullets();
+        checkCollisions();
+    }
+    draw();
+    requestAnimationFrame(update);
+}
+
+document.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowLeft") player.dx = -player.speed;
+    if (e.key === "ArrowRight") player.dx = player.speed;
+    if (e.key === " ") shoot();
+});
+document.addEventListener("keyup", (e) => {
+    if (e.key === "ArrowLeft" || e.key === "ArrowRight") player.dx = 0;
+});
+
+update();
+```
 
 ## Conclusiones
 
