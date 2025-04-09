@@ -19,6 +19,8 @@ Una invasión alienígena no está completa sin enfrentarse a un Boss Final.
 
 ![](https://github.com/jesusgpa/2024-2025-CSAAI/raw/main/L10/Images/alien-invaders-the-last-boss-static.png)
 
+Vamos a ver un ejemplo de como podríamos añadir un Boss Final a nuestro juego, empezamos por el html.
+
 * **alien-invaders-last-boss.html**
 
 ```html
@@ -37,6 +39,8 @@ Una invasión alienígena no está completa sin enfrentarse a un Boss Final.
 </html>
 ```
 
+Añadimos algo de estilo, básico, para dar algo de ambiente.
+
 * **alien-invaders.css**
 
 ```css
@@ -53,6 +57,8 @@ canvas {
     background: #111; 
 }
 ```
+
+Y por último, añadimos el JavaScript necesario para posicionar el Boss en la pantalla, capaz de soportar 10 impactos antes de ser derribado.
 
 * **alien-invaders-last-boss.js**
 
@@ -176,6 +182,8 @@ document.addEventListener("keyup", (e) => {
 update();
 ```
 
+Puedes utilizar estos recursos.
+
 ### Sonidos
 
 * [hit.mp3](https://github.com/jesusgpa/2024-2025-CSAAI/raw/main/L10/sound/hit.mp3)
@@ -186,9 +194,16 @@ update();
 
 * [boss.png](https://github.com/jesusgpa/2024-2025-CSAAI/raw/main/L10/assets/boss.png)
 
+
+## De "Kind Boss" a "Nasty Boss"
+
+Este Boss final es bastante amable, no se mueve y es sencillo de finalizar, vamos a hacerlo un poco más complicado.
+
+
+
 ## Conclusiones
 
-Con lo que se ha indicado en esta sesión ya deberías ser capaz de terminar tu juego.
+Esta sesión te servirá para añadir recursos adicionales a tu juego y hacerlo más espectacular.
 
 # Autor
 
