@@ -48,6 +48,8 @@
 
 * [L9: La receta para empezar](https://github.com/jesusgpa/2024-2025-CSAAI/wiki/Sesion-Laboratorio-9-Practica-3-2) 
 * [L10: Destruyendo ladrillos](https://github.com/jesusgpa/2024-2025-CSAAI/wiki/Sesion-Laboratorio-10-Practica-3-3)
+* [L10 Extendida: The Last Boss](https://github.com/jesusgpa/2024-2025-CSAAI/wiki/Sesion-Laboratorio-10-Extendida-Practica-3-3)
+
 
 ## Práctica 4: The Memory Games
 
