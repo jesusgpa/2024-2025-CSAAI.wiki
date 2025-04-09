@@ -53,8 +53,8 @@
 
 ## Práctica 4: The Memory Games
 
-* [L10: Memory](https://github.com/jesusgpa/2024-2025-CSAAI/wiki/Sesion-Laboratorio-10-Practica-4-1)
-* [L11: The Memory, el juego](https://github.com/jesusgpa/2024-2025-CSAAI/wiki/Sesion-Laboratorio-11-Practica-4-2)
+* [L11: Memory](https://github.com/jesusgpa/2024-2025-CSAAI/wiki/Sesion-Laboratorio-10-Practica-4-1)
+* [L12: The Memory, el juego](https://github.com/jesusgpa/2024-2025-CSAAI/wiki/Sesion-Laboratorio-11-Practica-4-2)
 
 ## Práctica 5: Simulando la red
 
