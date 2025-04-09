@@ -1,7 +1,7 @@
 # Sesión Laboratorio 16: T-Rex Runner Bot
 
 * **Tiempo**: 2h
-* **Fecha**: Martes, 9 de Mayo de 2023
+* **Fecha**: Martes, 8 de Mayo de 2025
 * **Objetivos de la sesión**:
   * Vamos a ver como funciona por dentro el famoso juego T-Rex Runner
 
