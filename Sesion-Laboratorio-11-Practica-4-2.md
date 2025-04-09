@@ -1,7 +1,7 @@
 # Sesión Laboratorio 11: Práctica 4-2
 
 * **Tiempo**: 2h
-* **Fecha**: Martes, 18 de Abril de 2024
+* **Fecha**: Martes, 24 de Abril de 2024
 * **Objetivos de la sesión**:
   * Implementar la lógica de juego
 
