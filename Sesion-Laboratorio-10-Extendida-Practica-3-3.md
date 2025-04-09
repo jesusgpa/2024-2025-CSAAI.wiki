@@ -70,8 +70,17 @@ const ctx = canvas.getContext("2d");
 const bossImg = new Image();
 bossImg.src = "assets/boss.png";
 
-const shootSound = new Audio("sound/shoot.mp3");
-const hitSound = new Audio("sound/hit.mp3");
+const shootSounds = [
+    new Audio("sound/shoot.mp3"),
+    new Audio("sound/shoot.mp3"),
+    new Audio("sound/shoot.mp3")
+];
+let shootIndex = 0;
+const hitSounds = [
+    new Audio("sound/hit.mp3"),
+    new Audio("sound/hit.mp3"),
+    new Audio("sound/hit.mp3")
+];
 const victorySound = new Audio("sound/victory.mp3");
 
 const player = {
@@ -130,7 +139,9 @@ function checkCollisions() {
             bullet.y + bullet.height > boss.y) {
             bullets.splice(bIndex, 1);
             boss.health--;
-            hitSound.play();
+            hitSounds[hitIndex].currentTime = 0;
+            hitSounds[hitIndex].play();
+            hitIndex = (hitIndex + 1) % hitSounds.length;
             if (boss.health <= 0) {
                 boss.alive = false;
                 victory = true;
@@ -142,7 +153,9 @@ function checkCollisions() {
 
 function shoot() {
     bullets.push({ x: player.x + player.width / 2 - 2.5, y: player.y, width: 5, height: 10, speed: 5 });
-    shootSound.play();
+    shootSounds[shootIndex].currentTime = 0;
+    shootSounds[shootIndex].play();
+    shootIndex = (shootIndex + 1) % shootSounds.length;
 }
 
 function drawVictory() {
