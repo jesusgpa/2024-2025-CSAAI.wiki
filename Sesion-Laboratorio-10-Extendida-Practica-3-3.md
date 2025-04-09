@@ -237,6 +237,10 @@ function moveBoss() {
 }
 ```
 
+Ya solo queda llamar a la función **moveBoss()** justo después de la función **checkCollisions()** dentro de la función de **update**.
+
+
+![](https://github.com/jesusgpa/2024-2025-CSAAI/raw/main/L10/Images/alien-invaders-the-last-boss-nasty.png)
 
 
 ## Conclusiones
