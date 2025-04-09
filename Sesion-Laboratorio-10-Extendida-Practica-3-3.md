@@ -15,6 +15,10 @@
 
 ## The Last Boss
 
+Una invasión alienígena no está completa sin enfrentarse a un Boss Final.
+
+![](https://github.com/jesusgpa/2024-2025-CSAAI/raw/main/L10/Images/alien-invaders-the-last-boss-static.png)
+
 * **alien-invaders-last-boss.html**
 
 ```html
@@ -171,6 +175,8 @@ document.addEventListener("keyup", (e) => {
 
 update();
 ```
+
+* [hit.mp3](https://github.com/jesusgpa/2024-2025-CSAAI/raw/main/L10/sound/hit.mp3)
 
 ## Conclusiones
 
