@@ -9,6 +9,7 @@
 
 * [The Last Boss](#the-last-boss)
 * [De "Kind Boss" a "Nasty Boss"](#de-kind-boss-a-nasty-boss)
+* [¿Le he dado?](#le-he-dado)
 * [Conclusiones](#conclusiones)
 * [Autores](#autores)
 * [Licencia](#licencia)
@@ -291,6 +292,71 @@ function drawBoss() {
     }
 }
 ```
+
+Con estas modificaciones, quedará más claro que el Boss ha recibido un impacto.
+
+## Pero ¿Le he dado de verdad?
+
+Solo para los muy jugones, y amantes de las explosiones, que quieren ver la explosión del impacto.
+
+Vamos a necesitar una imagen para la explosión.
+
+Tendremos añadir la carga de la imagen.
+
+```js
+
+const explosionImg = new Image();
+explosionImg.src = "assets/explosion.png";
+
+```
+
+Puedes conseguir tu imagen de explosión a continuación o utilizar otra:
+
+* [explosion.png](https://github.com/jesusgpa/2024-2025-CSAAI/raw/main/L10/assets/explosion.png)
+
+Lo siguiente es crear una lista de explosiones justo al principio:
+
+```js
+const explosions = [];
+```
+
+En **checkCollisions()**, justo después de boss.health--; y antes del if (boss.health <= 0), añade:
+
+```js
+
+explosions.push({
+    x: bullet.x - 20, // centramos un poco la explosión
+    y: bullet.y - 20,
+    width: 40,
+    height: 40,
+    timer: 10
+});
+
+```
+
+Añade la función **drawExplosions()**:
+
+```js
+
+function drawExplosions() {
+    explosions.forEach((explosion, index) => {
+        ctx.drawImage(explosionImg, explosion.x, explosion.y, explosion.width, explosion.height);
+        explosion.timer--;
+        if (explosion.timer <= 0) {
+            explosions.splice(index, 1);
+        }
+    });
+}
+
+```
+
+Y llama a **drawExplosions()** dentro de **draw()**, justo después de **drawBoss()**:
+
+```js
+drawBoss();
+drawExplosions();
+```
+
 
 ## Conclusiones
 
