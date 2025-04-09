@@ -1,7 +1,7 @@
 # Sesión Laboratorio 12: Práctica 5-1
 
 * **Tiempo**: 2h
-* **Fecha**: Jueves 25 de Abril de 2024
+* **Fecha**: Jueves 29 de Abril de 2024
 * **Objetivos de la sesión**:
   * Presentar la práctica 5
   * Aprender a acceder a los píxeles de las imágenes
