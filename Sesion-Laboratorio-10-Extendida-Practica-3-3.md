@@ -184,7 +184,7 @@ update();
 
 ### Imágenes
 
-* [hit.mp3](https://github.com/jesusgpa/2024-2025-CSAAI/raw/main/L10/assets/boss.png)
+* [boss.png](https://github.com/jesusgpa/2024-2025-CSAAI/raw/main/L10/assets/boss.png)
 
 ## Conclusiones
 
