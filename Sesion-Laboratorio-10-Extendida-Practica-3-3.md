@@ -15,7 +15,7 @@
 
 ## The Last Boss
 
-* ** alien-invaders-last-boss.html **
+* **alien-invaders-last-boss.html**
 
 ```html
 <!DOCTYPE html>
