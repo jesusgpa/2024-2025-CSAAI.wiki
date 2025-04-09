@@ -12,6 +12,7 @@
 * [¿Le he dado?](#le-he-dado)
 * [Pero ¿Le he dado de verdad?](#pero-le-he-dado-de-verdad)
 * [Is The Final Traka](#is-the-final-traka)
+* [¿Queda Mucho?](#queda-mucho)
 * [Conclusiones](#conclusiones)
 * [Autores](#autores)
 * [Licencia](#licencia)
@@ -399,6 +400,43 @@ Añade:
 ```js
 crearTracaFinal();
 ```
+
+## ¿Queda Mucho?
+
+¿No te parece buena idea cuanto le queda al Boss de vida para ser derrotado?
+
+Vamos a ver paso a paso como se puede hacer.
+
+Necesitamos una función para añadir una barra de vida **drawBossHealthBar()**:
+
+```js
+function drawBossHealthBar() {
+    if (!boss.alive) return;
+    const barWidth = 200;
+    const barHeight = 20;
+    const x = canvas.width - barWidth - 20;
+    const y = 20;
+
+    const healthRatio = boss.health / 10; // suponiendo 10 impactos totales
+
+    ctx.fillStyle = "gray";
+    ctx.fillRect(x, y, barWidth, barHeight);
+
+    ctx.fillStyle = "red";
+    ctx.fillRect(x, y, barWidth * healthRatio, barHeight);
+
+    ctx.strokeStyle = "white";
+    ctx.strokeRect(x, y, barWidth, barHeight);
+}
+```
+
+Y llamamos a **drawBossHealthBar()**; dentro de **draw()**.
+
+Quedaría algo así:
+
+![](https://github.com/jesusgpa/2024-2025-CSAAI/raw/main/L10/Images/alien-invaders-the-last-boss-health-bar.png)
+
+Con esto tendríamos una pantalla de Boss final aceptable, aunque seguro que se te han ocurrido miles de mejoras para hacer el reto aún más interesante.
 
 ## Conclusiones
 
