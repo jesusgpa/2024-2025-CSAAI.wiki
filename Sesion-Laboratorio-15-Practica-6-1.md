@@ -1,7 +1,7 @@
 # Sesión Laboratorio 15: Extra
 
 * **Tiempo**: 2h
-* **Fecha**: Jueves, 27 de Abril de 2023
+* **Fecha**: Jueves, 8 de Mayo de 2025
 * **Objetivos de la sesión**:
   * Experimentar con el vídeo remoto
 
