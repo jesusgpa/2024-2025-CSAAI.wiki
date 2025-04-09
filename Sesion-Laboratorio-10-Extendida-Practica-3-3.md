@@ -256,6 +256,41 @@ Ya solo queda llamar a la función **moveBoss()** justo después de la función 
 
 ![](https://github.com/jesusgpa/2024-2025-CSAAI/raw/main/L10/Images/alien-invaders-the-last-boss-nasty.png)
 
+## ¿Le he dado?
+
+Escuchamos un sonido con el impacto, pero no sabemos si le hemos dado o no.
+
+Vamos a solucionar eso.
+
+Añadimos un contador a la definición del Boss:
+
+```js
+damageTimer: 0
+```
+
+Activamos el temporizador cuando el Boss recibe un impacto en **checkCollisions()**, justo cuando restas vida:
+
+```js
+boss.damageTimer = 10;
+```
+
+Por último, modificamos **drawBoss()** para hacer parpadear al Boss y que se ponga rojo (dolorido? indignado?) mientras dura el temporizador.
+
+```js
+function drawBoss() {
+    if (!boss.alive) return;
+
+    ctx.drawImage(bossImg, boss.x, boss.y, boss.width, boss.height);
+
+    if (boss.damageTimer > 0) {
+        if (boss.damageTimer % 2 === 0) {
+            ctx.fillStyle = "rgba(255, 0, 0, 0.5)";
+            ctx.fillRect(boss.x, boss.y, boss.width, boss.height);
+        }
+        boss.damageTimer--;
+    }
+}
+```
 
 ## Conclusiones
 
