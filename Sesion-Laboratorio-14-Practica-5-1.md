@@ -1,7 +1,7 @@
 # Sesión Laboratorio 14: Extra
 
 * **Tiempo**: 2h
-* **Fecha**: Jueves, 20 de Abril de 2023
+* **Fecha**: Jueves, 8 de Mayo de 2025
 * **Objetivos de la sesión**:
   * Presentar la práctica 5
   * Aprender a acceder a los píxeles de las imágenes
