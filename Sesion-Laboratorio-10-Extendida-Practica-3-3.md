@@ -7,7 +7,7 @@
 
 ## Contenido
 
-* [The Last Boss](#introducci%C3%B3n)
+* [The Last Boss](#the-last-boss)
 * [Conclusiones](#conclusiones)
 * [Autores](#autores)
 * [Licencia](#licencia)
