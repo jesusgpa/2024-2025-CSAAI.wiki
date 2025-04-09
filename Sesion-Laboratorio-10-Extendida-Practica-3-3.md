@@ -10,6 +10,8 @@
 * [The Last Boss](#the-last-boss)
 * [De "Kind Boss" a "Nasty Boss"](#de-kind-boss-a-nasty-boss)
 * [¿Le he dado?](#le-he-dado)
+* [Pero ¿Le he dado de verdad?]()
+* [Is The Final Traka](#is-the-final-traka)
 * [Conclusiones](#conclusiones)
 * [Autores](#autores)
 * [Licencia](#licencia)
@@ -356,6 +358,9 @@ Y llama a **drawExplosions()** dentro de **draw()**, justo después de **drawBos
 drawBoss();
 drawExplosions();
 ```
+
+## Is The Final Traka
+
 
 
 ## Conclusiones
