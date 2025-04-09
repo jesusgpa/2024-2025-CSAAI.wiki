@@ -93,8 +93,6 @@
 
 ### Curso 2024/2025
 
-* [2024 - 6 de Marzo: L3204 9:00 - 12:00 Parcial 1 ]  
-<!--
-* [2024 - 13 de Mayo L3202 y L3203 9:00 - 12:00 : Parcial 2 ]
-* [2024 - 26 de Junio L3204 (Por confirmar) 9:00 - 12:00 : Final. Conv. extraordinaria + Entrega de prácticas ]
--->
+* [2025 - 6 de Marzo: L3204 9:00 - 12:00 Parcial 1 ]  
+* [2025 - 19 de Mayo L3202 y L3203 9:00 - 12:00 : Parcial 2 ]
+* [2025 - 4 de Julio L3208 9:00 - 12:00 : Final. Conv. extraordinaria + Entrega de prácticas ]
