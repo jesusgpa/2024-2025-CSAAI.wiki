@@ -8,6 +8,7 @@
 ## Contenido
 
 * [The Last Boss](#the-last-boss)
+* [De "Kind Boss" a "Nasty Boss"](#de-kind-boss-a-nasty-boss)
 * [Conclusiones](#conclusiones)
 * [Autores](#autores)
 * [Licencia](#licencia)
