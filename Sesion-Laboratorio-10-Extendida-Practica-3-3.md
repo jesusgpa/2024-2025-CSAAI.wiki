@@ -361,7 +361,44 @@ drawExplosions();
 
 ## Is The Final Traka
 
+El Boss se merece una buena traca final ¿No te parece? Vamos a ver como se haría.
 
+Añadimos la función **crearTracaFinal()** por ejemplo después de **checkCollisions()**:
+
+```js
+function crearTracaFinal() {
+    const numExplosiones = 12;
+
+    for (let i = 0; i < numExplosiones; i++) {
+        const delay = i * 100; // separamos en el tiempo
+
+        setTimeout(() => {
+            const offsetX = Math.random() * boss.width;
+            const offsetY = Math.random() * boss.height;
+
+            explosions.push({
+                x: boss.x + offsetX - 20,
+                y: boss.y + offsetY - 20,
+                width: boss.width,
+                height: boss.height,
+                timer: 15
+            });
+        }, delay);
+    }
+}
+```
+
+Llama a **crearTracaFinal()** al morir el boss, en **checkCollisions()**, justo después de:
+
+```js
+victory = true;
+```
+
+Añade:
+
+```js
+crearTracaFinal();
+```
 
 ## Conclusiones
 
