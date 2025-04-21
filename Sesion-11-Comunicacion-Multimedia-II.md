@@ -155,15 +155,14 @@ A la aplicación le llegan exactamente los mismos paquetes que se habían enviad
 
 ## Ejercicio 1
 
-En el receptor se reciben un grupo de 6 paquetes de 5 bits, 
+En el receptor se reciben un grupo de 6 paquetes de 5 bits, pero el paquete 3 NO llega.
 
 P1 = 00100, 
-P2 = 11111, 
+P2 = 11111,
+P3 = [   ], 
 P4 = 10101, 
 P5 = 00000, 
-P6 = 01110, 
-
-pero el paquete 3 NO llega. 
+P6 = 01110. 
 
 Si se está usando una técnicas FEC genérica, determinar cuál era el paquete 3.
 
