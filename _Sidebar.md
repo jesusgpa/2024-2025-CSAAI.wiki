@@ -56,11 +56,8 @@
 
 ## Práctica 5: Simulando la red
 
-<!--
-
-* [L12: Simulando la red](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-Laboratorio-12-Practica-5-1)
-* [L13: The Internet](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-Laboratorio-13-Practica-5-2)
--->
+* [L12: Simulando la red](https://github.com/jesusgpa/2024-2025-CSAAI/wiki/Sesion-Laboratorio-12-Practica-5-1)
+* [L13: The Internet](https://github.com/jesusgpa/2024-2025-CSAAI/wiki/Sesion-Laboratorio-13-Practica-5-2)
 
 ## Extras
 
